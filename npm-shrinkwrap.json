@@ -10,7 +10,7 @@
       "license": "MIT",
       "dependencies": {
         "@modelcontextprotocol/server": "2.4.0",
-        "libpg-query": "18.2.2",
+        "libpg-query": "18.3.0",
         "pg": "8.23.1",
         "pgsql-deparser": "18.4.1",
         "zod": "4.6.7"
@@ -1776,9 +1776,9 @@
       }
     },
     "node_modules/libpg-query": {
-      "version": "18.2.2",
-      "resolved": "https://registry.npmjs.org/libpg-query/-/libpg-query-18.2.2.tgz",
-      "integrity": "sha512-BOKY0X05vnxkFe+FD8JH71sSO560UKoSRv9Fsy67zapmryhqcew+4Hq0Phu8a6mcENklK7LiHJi0d0j8DbIb4A==",
+      "version": "18.3.0",
+      "resolved": "https://registry.npmjs.org/libpg-query/-/libpg-query-18.3.0.tgz",
+      "integrity": "sha512-JHoTTsuDC85VBQj74iUo61+k74dNU/ef/s3nTPnld7wX+jPUq8oNrAPi1g+CNtj0TK8YoRTQn9ROPGN4/RGVsQ==",
       "license": "MIT",
       "dependencies": {
         "@pgsql/types": "^18.0.0"
