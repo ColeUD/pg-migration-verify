@@ -12,7 +12,7 @@
         "@modelcontextprotocol/server": "2.4.0",
         "libpg-query": "18.2.2",
         "pg": "8.23.1",
-        "pgsql-deparser": "18.4.1",
+        "pgsql-deparser": "18.5.8",
         "zod": "4.6.7"
       },
       "bin": {
@@ -504,9 +504,9 @@
       }
     },
     "node_modules/@pgsql/quotes": {
-      "version": "18.2.4",
-      "resolved": "https://registry.npmjs.org/@pgsql/quotes/-/quotes-18.2.4.tgz",
-      "integrity": "sha512-muCDdPu/bM/f9d7IquBNfkMgiRPehv6vvjdhSMxXeVKwJKPX9xIscDu11ju15s7UeEXoWntE8zrSaR9wQ9wgCg==",
+      "version": "18.2.6",
+      "resolved": "https://registry.npmjs.org/@pgsql/quotes/-/quotes-18.2.6.tgz",
+      "integrity": "sha512-sSgfoskjN0aJ3Jk4q9y8j0UEICXrk74GCPJJAbbhI5+VLkWR24+494y9KQPg1h+O8Juf2FMAmEIc1MUAPxD+UQ==",
       "license": "MIT"
     },
     "node_modules/@pgsql/types": {
@@ -2319,12 +2319,12 @@
       }
     },
     "node_modules/pgsql-deparser": {
-      "version": "18.4.1",
-      "resolved": "https://registry.npmjs.org/pgsql-deparser/-/pgsql-deparser-18.4.1.tgz",
-      "integrity": "sha512-1X+9CweV6UIlD3BTvD6vz04ihoFSxovwYdT10ZXqsGOPxC3DCyjR8afOAr5Yxqi6Mnxc2alexpAUmSv1cb7uqA==",
+      "version": "18.5.8",
+      "resolved": "https://registry.npmjs.org/pgsql-deparser/-/pgsql-deparser-18.5.8.tgz",
+      "integrity": "sha512-OT7V+5ZulEAynwRpshd2qNMLc7yxnMl0xHrVhApNWmOi+9jFZ9sNG5rSgy+WAv1UEmyKW+Qi1V495q9+imWmqQ==",
       "license": "MIT",
       "dependencies": {
-        "@pgsql/quotes": "18.2.4",
+        "@pgsql/quotes": "18.2.6",
         "@pgsql/types": "^18.0.0"
       }
     },
