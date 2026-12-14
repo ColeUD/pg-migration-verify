@@ -50,7 +50,7 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.5.0",
     "libpg-query": "18.2.2",
     "pg": "8.23.1",
     "pgsql-deparser": "18.4.1",
